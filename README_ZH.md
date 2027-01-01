@@ -18,11 +18,25 @@
 <a href="https://github.com/inclusionAI/Realtime-Venus"><img src="https://img.shields.io/badge/GitHub-Realtime--Venus-181717.svg?logo=github&logoColor=white" alt="GitHub"></a>
 </p>
 
-[项目介绍](#项目介绍) · [快速开始](#快速开始) · [评测结果](#评测结果) · [代码结构](#代码结构) · [引用](#引用)
+[最新动态](#最新动态) · [项目介绍](#项目介绍) · [快速开始](#快速开始) · [评测结果](#评测结果) · [代码结构](#代码结构) · [引用](#引用)
 
 </div>
 
-## 项目介绍
+## 最新动态
+
+🔥 **[2027.01] [Realtime-Venus-Omni-1.5](https://github.com/inclusionAI/Realtime-Venus-Omni-1.5) 正式开源！**
+
+继此前开源 Realtime-Venus-Omni 和 Realtime-Venus-Audio 两款 9B 全双工交互模型后，我们带来了新一代 **Realtime-Venus-Omni-1.5**！在保持 **9B 参数量不变**的情况下，进一步实现了更快的响应、更强的流式理解，以及全双工交互中的原生工具调用。
+
+### 核心亮点
+
+⚡ **更快的响应**　流式分块从 1 秒缩短至 500 毫秒，模型侧平均接话时延从上一代的 1.87 秒降至 **0.82 秒**，缩短 **56.1%**，在 [Full-Duplex-Bench v1](https://arxiv.org/pdf/2612.45903#page=20) 参评的 Omni 全双工模型中响应时间领先。手机视频对话实测中，平均端到端响应时延为 1.824 秒，与豆包的 1.802 秒相当。
+
+👀 **更强的流式理解**　在标准上下文下，Realtime-Venus-Omni-1.5 在 [8 项视频理解基准](https://arxiv.org/pdf/2612.45903#page=22)中的 **7 项**位列同尺寸（9B）开源模型第一。在 [5 项在线视频交互基准](https://arxiv.org/pdf/2612.45903#page=23)上，得分均超过 Sage-Interaction 和 GPT-Realtime-2，其中 **4 项**位列同尺寸开源模型第一。
+
+🛠️ **全双工交互中的原生工具调用**　模型可以直接调用[你注册的工具](https://github.com/inclusionAI/Realtime-Venus-Omni-1.5/blob/HEAD/harness/README_ZH.md#注册自己的工具)，也可以把耗时任务交给后台智能体，同时继续与你对话。在 [Full-Duplex-Bench v3](https://arxiv.org/pdf/2612.45903#page=25) 中，流式语音工具调用首次成功率（Pass@1）达到 **69%**，开源模型第一，并超过 GPT-Realtime、Gemini 3.1 Live 等知名闭源模型。
+
+👉 **[探索 Realtime-Venus-Omni-1.5](https://github.com/inclusionAI/Realtime-Venus-Omni-1.5)** · [Hugging Face](https://huggingface.co/inclusionAI/Realtime-Venus-Omni-1.5) · [ModelScope](
 
 **实时看、听、说，让后台任务与对话同时进行。** Realtime-Venus 将全双工对话模型与异步执行框架结合起来：你可以让助手处理任务，同时继续和它交流；任务完成后，结果回到同一段对话中，由模型用语音告诉你。
 
