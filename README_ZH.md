@@ -36,7 +36,9 @@
 
 🛠️ **全双工交互中的原生工具调用**　模型可以直接调用[你注册的工具](https://github.com/inclusionAI/Realtime-Venus-Omni-1.5/blob/HEAD/harness/README_ZH.md#注册自己的工具)，也可以把耗时任务交给后台智能体，同时继续与你对话。在 [Full-Duplex-Bench v3](https://arxiv.org/pdf/2612.45903#page=25) 中，流式语音工具调用首次成功率（Pass@1）达到 **69%**，开源模型第一，并超过 GPT-Realtime、Gemini 3.1 Live 等知名闭源模型。
 
-👉 **[探索 Realtime-Venus-Omni-1.5](https://github.com/inclusionAI/Realtime-Venus-Omni-1.5)** · [Hugging Face](https://huggingface.co/inclusionAI/Realtime-Venus-Omni-1.5) · [ModelScope](
+👉 **[探索 Realtime-Venus-Omni-1.5](https://github.com/inclusionAI/Realtime-Venus-Omni-1.5)** · [Hugging Face](https://huggingface.co/inclusionAI/Realtime-Venus-Omni-1.5) · [ModelScope](https://modelscope.cn/models/inclusionAI/Realtime-Venus-Omni-1.5) · [技术报告](https://arxiv.org/abs/2612.45903)
+
+## 项目介绍
 
 **实时看、听、说，让后台任务与对话同时进行。** Realtime-Venus 将全双工对话模型与异步执行框架结合起来：你可以让助手处理任务，同时继续和它交流；任务完成后，结果回到同一段对话中，由模型用语音告诉你。
 
