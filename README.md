@@ -18,9 +18,25 @@
 <a href="https://github.com/inclusionAI/Realtime-Venus"><img src="https://img.shields.io/badge/GitHub-Realtime--Venus-181717.svg?logo=github&logoColor=white" alt="GitHub"></a>
 </p>
 
-[Overview](#overview) · [Quick start](#quick-start) · [Results](#results) · [Code map](#code-map) · [Citation](#citation)
+[News](#news) · [Overview](#overview) · [Quick start](#quick-start) · [Results](#results) · [Code map](#code-map) · [Citation](#citation)
 
 </div>
+
+## News
+
+🔥 **[2027.01] [Realtime-Venus-Omni-1.5](https://github.com/inclusionAI/Realtime-Venus-Omni-1.5) is now open source!**
+
+Building on Realtime-Venus-Omni, we introduce **Realtime-Venus-Omni-1.5**, bringing faster responses, stronger streaming understanding, and native tool use in full-duplex conversations, all while maintaining the same **9B parameter count**.
+
+### Highlights
+
+⚡ **Faster responses.** We reduced the streaming chunk size from 1 s to 500 ms. Mean model-side turn-taking latency fell **56.1%**, from 1.87 s (V1) to **0.82 s** (V1.5). On [Full-Duplex-Bench v1](https://arxiv.org/pdf/2612.45903#page=20), Realtime-Venus-Omni-1.5 ranks among the most responsive full-duplex omni-modal models. In video calls on mobile phones, end-to-end response latency averaged 1.824 s for Realtime-Venus-Omni-1.5 and 1.802 s for Doubao.
+
+👀 **Stronger streaming understanding.** With standard context, Realtime-Venus-Omni-1.5 ranked first among the 9B open-source models evaluated on **7 of 8** [video understanding benchmarks](https://arxiv.org/pdf/2612.45903#page=22). It outperformed Sage-Interaction and GPT-Realtime-2 on all five [online video interaction benchmarks](https://arxiv.org/pdf/2612.45903#page=23) and ranked first among 9B open-source models on **4 of 5**.
+
+🛠️ **Native tool use in full-duplex conversations.** Realtime-Venus-Omni-1.5 can call [tools you register](https://github.com/inclusionAI/Realtime-Venus-Omni-1.5/blob/HEAD/harness/README.md#register-your-own-tool) directly or delegate longer tasks to a background agent while you keep talking. On [Full-Duplex-Bench v3](https://arxiv.org/pdf/2612.45903#page=25), Realtime-Venus-Omni-1.5 achieves **69% Pass@1** for tool use with streaming speech, ranking first among open-source models and outperforming well-known closed-source models such as GPT-Realtime and Gemini 3.1 Live.
+
+👉 **[Explore Realtime-Venus-Omni-1.5](https://github.com/inclusionAI/Realtime-Venus-Omni-1.5)** · [Hugging Face](https://huggingface.co/inclusionAI/Realtime-Venus-Omni-1.5) · [ModelScope](https://modelscope.cn/models/inclusionAI/Realtime-Venus-Omni-1.5) · [Technical Report](https://arxiv.org/abs/2612.45903)
 
 ## Overview
 
